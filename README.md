@@ -43,8 +43,8 @@ Nb. Door *open* toe te voegen aan een *details* element kun je deze standaard op
 
   #### Screenshot(s) van de tweede pagina (small screen):
   hier de naam van de pagina  
-  <img src="![alt text](readme-images/productdetail-pagina.jpeg) width="375px" alt="product pagina">
- 
+  <img src="readme-images/productdetail-pagina.jpeg" width="375px" alt="product pagina"> 
+  
 </details>
 
 
