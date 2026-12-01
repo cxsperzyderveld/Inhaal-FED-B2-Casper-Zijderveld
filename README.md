@@ -20,7 +20,7 @@ Nb. Door *open* toe te voegen aan een *details* element kun je deze standaard op
   #### Je startniveau:
   Start niveau: Blauw
   #### Je focus:
-  hier je focus (kies uit responsive óf surface plane) - weet ik nog niet
+  Surface plane
  
 </details>
 
@@ -44,7 +44,6 @@ Nb. Door *open* toe te voegen aan een *details* element kun je deze standaard op
   #### Screenshot(s) van de tweede pagina (small screen):
   hier de naam van de pagina  
   <img src="readme-images/productdetail-pagina.jpeg" width="375px" alt="product pagina"> 
-  
 </details>
 
 
@@ -56,6 +55,11 @@ Nb. Door *open* toe te voegen aan een *details* element kun je deze standaard op
 
   ### Bevindingen
   Lijst met je bevindingen die in de test naar voren kwamen:
+  Screenreader: Leest de pagina titel, leest knoppen, noemt links geeft info hoe je de link bezoekt, doorloopt elke carrousel
+  Simulation Gloves - slechte meteroriek: Lastig om 1 houding aan te houden dus lastig om uberhaupt door te klikken op de website
+  Visuele beperking: Midden van het scherm amper zichtbaar, Tekst lastig in 1x te lezen, knoppen minder duidelijk, kleine elementen op donkere achtergrond niet zichtbaar. 
+  Spasmes/ parkinson: lastig om de website te gebruiken. 
+
 
 </details>
 
@@ -67,7 +71,7 @@ Nb. Door *open* toe te voegen aan een *details* element kun je deze standaard op
   <summary>uitwerken na afloop 3<sup>e</sup> werkgroep</summary>
 
   ### de hele pagina: 
-  <img src="readme-images/dummy-plaatje.jpg" width="375px" alt="breakdown van de hele pagina">
+  <img src="readme-images/breakdownschets.jpg" width="375px" alt="breakdown van de hele pagina">
 
   ### dynamisch deel (bijv menu): 
   <img src="readme-images/dummy-plaatje.jpg" width="375px" alt="breakdown van een dynamisch deel">
