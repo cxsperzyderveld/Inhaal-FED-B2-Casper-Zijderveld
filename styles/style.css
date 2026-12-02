@@ -29,3 +29,8 @@
 
 /* jouw code */
 
+ul {
+	/*display: flex;
+	align-items: center;*/
+	list-style: none;
+}
